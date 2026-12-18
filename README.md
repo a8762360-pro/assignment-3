@@ -55,7 +55,7 @@ EventHive tracks organizers, attendees, events, and ticket reservations. The sch
 
 ## ERD
 
-[EventHive ERD on DrawSQL](REPLACE_WITH_DRAWSQL_URL)
+[EventHive ERD on DrawSQL](https://drawsql.app/teams/md-alomgir/diagrams/eventhive)
 
 ## `queries.sql` Walkthrough
 
