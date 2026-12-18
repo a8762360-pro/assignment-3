@@ -1,4 +1,6 @@
--- create eventhive database
+-- EventHive 
+-- Database: PostgreSQL
+-- Table used: users,events,bookings
 
 -- Query 1 
 -- Booking history: Return the booking ID, attendee’s name, event ID, event title, ticket quantity, original booking total, and status for every booking.
@@ -13,8 +15,6 @@ select b.id as booking_id,
 from bookings as b inner join users as u on b.attendee_id = u.id
 inner join events as e on b.event_id = e.id
 order by b.id asc
-
-
 
 
 -- Query 2 
@@ -34,7 +34,6 @@ where not exists (
 order by e.id asc;
 
 
-
 -- Query 3
 -- Available tech events: Find events in the tech category that have at least one available seat and start on or after 1 February 2027 at 09:00 in Dhaka (2027-02-01 09:00:00+06).
 -- Use this fixed cutoff even if you run the query on another day. 
@@ -50,7 +49,6 @@ where category = 'tech' and
   available_seats > 0
 and date >= '2027-02-01 09:00:00+06'
 order by e.date asc, e.id asc;
-
 
 
 -- Query 4 
