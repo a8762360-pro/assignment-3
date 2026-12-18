@@ -14,7 +14,7 @@ select b.id as booking_id,
   b.status 
 from bookings as b inner join users as u on b.attendee_id = u.id
 inner join events as e on b.event_id = e.id
-order by b.id asc
+order by b.id asc;
 
 
 -- Query 2 
