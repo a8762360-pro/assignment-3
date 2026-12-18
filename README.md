@@ -46,12 +46,12 @@ EventHive tracks organizers, attendees, events, and ticket reservations. The sch
 
 ## Relationships
 
-| Relationship | Forward | Reverse | Notes |
-|---|---|---|---|
-| `users` → `events` | 1:N | N:1 | An organizer can host zero or more events; each event has one organizer. |
-| `users` → `bookings` | 1:N | N:1 | A user can place zero or more bookings; each booking belongs to one user. |
-| `events` → `bookings` | 1:N | N:1 | An event can have zero or more bookings; each booking targets one event. |
-| `users` ↔ `events` | M:N | M:N | Represented through `bookings` alongside attendee/event foreign keys. |
+| Relationship | Type | How It Works |
+| :--- | :---: | :--- |
+| **User organizes Events** | `1:N` / `N:1` | One organizer can create many events (or none), and each event is hosted by one organizer (`events.organizer_id`). |
+| **User makes Bookings** | `1:N` / `N:1` | One user can make multiple bookings (or none), and each booking belongs to one user (`bookings.attendee_id`). |
+| **Event receives Bookings** | `1:N` / `N:1` | One event can have many bookings (or none), and each booking is for one event (`bookings.event_id`). |
+| **Users attend Events** | `M:N` | Many users can attend many events. This is handled through the `bookings` table, which also stores ticket count, total price, and status. |
 
 ## ERD
 
