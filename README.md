@@ -53,9 +53,9 @@ EventHive tracks organizers, attendees, events, and ticket reservations. The sch
 | **Event receives Bookings** | `1:N` / `N:1` | One event can have many bookings (or none), and each booking is for one event (`bookings.event_id`). |
 | **Users attend Events** | `M:N` | Many users can attend many events. This is handled through the `bookings` table, which also stores ticket count, total price, and status. |
 
-## ERD
+## ERD Link:
+https://drawsql.app/teams/md-alomgir/diagrams/eventhive
 
-[EventHive ERD on DrawSQL](https://drawsql.app/teams/md-alomgir/diagrams/eventhive)
 
 ## `queries.sql` Walkthrough
 
@@ -77,6 +77,5 @@ All four queries are ordered in `queries.sql` with exact required output column 
 
 Tested table constraints and all four queries in PostgreSQL against a small sample dataset (5 users, 7 events, 15 bookings) and checked exact column names and ordering.
 
-## Viva Video
-
-[Viva Video Link](REPLACE_WITH_VIDEO_URL)
+## Viva Video Link:
+https://drive.google.com/drive/folders/1Lnzu_wp0tEcPJg3NLvXH0kAUJUasNxRa?usp=sharing
